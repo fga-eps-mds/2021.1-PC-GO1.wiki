@@ -8,7 +8,7 @@
  - Filipe Pereira Fortes	[@16bits](https://github.com/16bits)
  - Carlos Eduardo Miranda Roriz	[@CaduRoriz](https://github.com/CaduRoriz)
  - Ivan Diniz Dobbin	[@darmsDD](https://github.com/darmsDD)
- - João Matheus de Sousa Rodrigues	[@rjoao](https://github.com/rjoao)
+ - João Matheus de Sousa Rodrigues	[@J-Matheus](https://github.com/J-Matheus)
 
 
 Wiki destinada para rastro de planejamento das contribuições da equipe PC-GO1 referente as matérias de Métodos de Desenvolvimento de Software e Engenharia de Produto de Software
