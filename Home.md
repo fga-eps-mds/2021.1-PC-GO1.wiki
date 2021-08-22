@@ -11,4 +11,4 @@
  - João Matheus de Sousa Rodrigues	[@J-Matheus](https://github.com/J-Matheus)
 
 
-Wiki destinada para rastro de planejamento das contribuições da equipe PC-GO1 referente as matérias de Métodos de Desenvolvimento de Software e Engenharia de Produto de Software
+Wiki destinada para rastro de planejamento das contribuições da equipe PC-GO1 referente às matérias de Métodos de Desenvolvimento de Software e Engenharia de Produto de Software
