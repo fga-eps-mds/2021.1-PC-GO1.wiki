@@ -5,7 +5,6 @@
  - João Gabriel Rossi [@bielrossi15](https://github.com/bielrossi15)
  - Gabriel Marcolino Rodrigues	[@GabrielMR356](https://github.com/GabrielMR356)
  - Lorenzo de Lima Alves dos Santos	[@Lorenzo7377](https://github.com/Lorenzo7377)
- - Filipe Pereira Fortes	[@16bits](https://github.com/16bits)
  - Carlos Eduardo Miranda Roriz	[@CaduRoriz](https://github.com/CaduRoriz)
  - Ivan Diniz Dobbin	[@darmsDD](https://github.com/darmsDD)
  - João Matheus de Sousa Rodrigues	[@J-Matheus](https://github.com/J-Matheus)
